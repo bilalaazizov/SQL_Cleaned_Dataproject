@@ -1,0 +1,134 @@
+order_id,customer_name,email,order_date,product_name,quantity,price,country,order_status,social_media
+1,Bava Garcia,ava.garcia@mail.com,26-11-23,apple Watch,1,2499,USA,Shipped,Instagram
+2,Harper Adams,harper.a@mail.com,02-12-23,macbook,1,2499,UK,Shipped,Instagram
+3,Amelia Green,amelia.g@gmail.com,30-11-23,Samsung,1,"$1,699 ",GER,delivered,tiktok
+4,Amelia Green,amelia.g@gmail.com,30-11-23,Samsung,1,"$1,699 ",GER,delivered,tiktok
+5,William Wright,will.wright@gmail.com,29-11-23,apple watch,1,1599,USA,Pending,Instagram
+6,Aisha Khan,aisha.khan@outlook,10-11-23,ApplE,1,1299.99,CANADA,Returned,Instagram
+7,Aisha Khan,aisha.khan@outlook,10-11-23,ApplE,1,1299.99,CANADA,Returned,Instagram
+8,Aisha Khan,aisha.khan@outlook,10-11-23,ApplE,1,1299.99,CANADA,Returned,Instagram
+9,NULL,jessica@abc.com,09-11-23,apple,1,1299.99,canada,returned,in_stagram
+10,NULL,jessica@abc.com,09-11-23,apple,1,1299.99,canada,returned,in_stagram
+11,Sophia White,sophia.white@gmail.com,15-11-23,Samsungg,1,"1,299.99",UK,Delivered,LinkedIn
+12,David Miller,david@@miller.com,16-11-23,apple watch,1,1199,USA,Pending,Facebook
+13,James Lewis,james.lewis@gmail.com,21-11-23,macbook,3 pcs,1199,USA,Delivered,TikTok
+14,Carlos Hernández,carlos@hernandez.com,08-11-23,Samsungg,1,"1,099.00",spain,DELIVERED,Facebook
+15,Carlos Hernández,carlos@hernandez.com,08-11-23,Samsungg,1,"1,099.00",spain,DELIVERED,Facebook
+16,Carlos Hernández,carlos@hernandez.com,08-11-23,Samsungg,1,1099,Spain,delivered,TikTok
+17,ahmed ali,ahmed@ali.com,14-11-23,Samsungg,1,$999 ,uae,delivered,tiktok
+18,ahmed ali,ahmed@ali.com,14-11-23,Samsungg,1,$999 ,uae,delivered,tiktok
+19,Daniel Baker,daniel.b@gmail.com,01-12-23,macbook,1,999,USA,Delivered,Facebook
+20,Mary Johnson,mary.j@gmail.com,06-11-23,MacbooK,2,800,UK,Returned,Facebook
+21,Mary Johnson,mary.j@gmail.com,06-11-23,macbook,2,800,United Kingdom,returned,instagram
+22,Mary Johnson,mary.j@gmail.com,06-11-23,macbook,2,800,United Kingdom,returned,instagram
+23,Alexander Cook,alex.cook@gmail,04-12-23,macbook,1,$799 ,usa,Delivered,FB
+24,Alexander Cook,alex.cook@gmail,04-12-23,macbook,1,$799 ,usa,Delivered,FB
+25,Sarah Thompson,sarah.t@gmail.com,30-10-23,macbook,2,799,US,refunded,Instagram
+26,SARAH THOMPSON,sarah.t@gmail.com,30-10-23,macbook,two,799,United States,shipped,TikTok
+27,SARAH THOMPSON,sarah.t@gmail.com,30-10-23,macbook,two,799,United States,shipped,TikTok
+28,Christian Lee,chris.l@gmail.com,27-12-23,Samsungg,1,759,UK,Delivered,TikTok
+29,Axel Reed,axel.r@gmail.com,06-01-24,MacbooK,1,749,UK,Pending,Facebook
+30,Charlotte King,charlotte.k@gmail.com,28-11-23,Samsungg,1,749,UK,Delivered,Facebook
+31,Ethan Young,ethan.young@gmail.com,23-11-23,apple watch,1,699,USA,Pending,Instagram
+32,Olivia Green,olivia.green@gmail.com,17-11-23,Samsung,2,699,Germany,Delivered,Instagram
+33,Michael Lee,michael.lee@gmail.com,13-11-23,apple,1,599,Canada,Shipped,Facebook
+34,tom o'brien,tom.obrien@gmail.com,05-11-23,Macbook,1,599,uk,Delivered,Instagram
+35,Tom O'Brien,,05-11-23,Macbook,1,599,UK,Delivered,Instagram
+36,Tom O'Brien,,05-11-23,Macbook,1,599,UK,Delivered,Instagram
+37,Owen Rivera,owen.r@mail.com,11-12-23,Apple,1,549,Canada,Pending,Instagram
+38,Liam Wilson,liam.wilson@mail,18-11-23,macbook,1,499,UK,shipped,TikTok
+39,Lily Evans,lily.e@gmail.com,10-12-23,macbook,1,499,USA,Delivered,Facebook
+40,Noah Davis,noah.d@gmail.com,19-11-23,macbook,1,499,USA,Delivered,Facebook
+41,Grace Nelson,grace.n@gmail.com,05-12-23,MacbooK,1,449,UK,Pending,Instagram
+42,John Smith,john.smith@gmail.com,02-11-23,macbook,1,399.99,usa,delivered,Faceboook
+43,John Smith,john.smith@gmail.com,02-11-23,macbook,1,399.99,usa,Delivered,tik_tok
+44,John Smith,john.smith@gmail.com,02-11-23,macbook,1,399.99,usa,Delivered,tik_tok
+45,john smith,john.smith@gmail.com,11-02-23,macbook,1,$399.99 ,USA,delivered,Tiktok
+46,Logan Hill,logan.hill@gmail.com,03-12-23,apple,1,399,Canada,Returned,TikTok
+47,Thea Rose,thea.r@mail.com,04-02-24,macbook,1,399,USA,Delivered,TikTok
+48,Alice Evans,alice.e@mail.com,17-01-24,Macbook,1,339,UK,Delivered,TikTok
+49,Alice Evans,alice.e@mail.com,17-01-24,Macbook,1,339,UK,Delivered,TikTok
+50,Benjamin Lee,benjamin.lee@outlook.com,27-11-23,apple,1,329,Canada,Returned,TikTok
+51,Jude Allen,jude.a@gmail.com,31-12-23,apple Watch,1,299,USA,Shipped,Facebook
+52,Emma Clark,,20-11-23,apple,1,299,Canada,returned,Instagram
+53,Clara Ortiz,clara.o@mail.com,15-01-24,Apple Watch,1,250,USA,Delivered,Facebook
+54,Elena Rose,elena.r@gmail.com,19-12-23,macbook,1,249,UK,Shipped,Facebook
+55,Emily Brown,emily.brown@mail.com,12-11-23,Apple Watch,1,249,usa,delivered,Instagram
+56,Isaac Gray,isaac.g@gmail.com,16-12-23,macbook,1,249,UK,Shipped,Facebook
+57,Julian Cox,julian.c@gmail.com,25-12-23,apple Watch,1,249,USA,Returned,Facebook
+58,Ivy Brooks,ivy.b@mail.com,13-01-24,Macbook,1,229,UK,Delivered,Instagram
+59,Stella Moore,stella.m@mail.com,30-12-23,Samsung,1,229,Germany,Pending,TikTok
+60,Mabel King,mabel.k@mail.com,21-01-24,Samsung,1,219,Germany,Pending,Facebook
+61,Hazel Cruz,hazel.c@mail.com,22-12-23,apple Watch,1,199,USA,Pending,Facebook
+62,Henry Brooks,henry.b@mail.com,07-12-23,apple Watch,1,199,USA,Shipped,Facebook
+63,Iris Ward,iris.w@mail.com,05-01-24,Apple Watch,1,199,USA,Delivered,TikTok
+64,Luke Reed,luke.r@mail.com,14-12-23,Samsung,1,199,Germany,Pending,Instagram
+65,Luna Wood,luna.w@mail.com,24-12-23,Apple,1,199,Canada,Delivered,TikTok
+66,Layla Long,layla.l@gmail.com,15-12-23,Apple Watch,1,179,USA,Delivered,TikTok
+67,June Perry,june.p@mail.com,08-02-24,samsung,1,169,Germany,Pending,Facebook
+68,Sebastian Ward,seb.ward@gmail.com,06-12-23,Samsung,1,169,Germany,Delivered,TikTok
+69,Arthur Cox,arthur.c@gmail.com,28-01-24,Macbook,1,159,UK,Delivered,Instagram
+70,Mila James,mila.j@mail.com,17-12-23,Apple Watch,1,159,USA,Delivered,Instagram
+71,Andrew Kim,andrew.k@gmail.com,23-12-23,macbook,1,$149.00 ,United Kingdom,shipped,insta
+72,Ezra Young,ezra.y@gmail.com,02-01-24,MacbooK,1,149,UK,Pending,TikTok
+73,Finn Ortiz,finn.o@mail.com,10-02-24,Macbook,1,149,UK,Delivered,TikTok
+74,Isabella Hall,isabella.hall@gmail.com,22-11-23,Macbook,1,149,UK,Delivered,Facebook
+75,Nathan Bell,nathan.b@mail.com,20-12-23,Samsung,1,149,Germany,Delivered,Instagram
+76,Otis Gray,otis.g@gmail.com,20-01-24,Macbook,1,149,UK,Delivered,TikTok
+77,Ryan Cooper,ryan.c@gmail.com,12-12-23,apple Watch,1,149,USA,Shipped,TikTok
+78,Mia Scott,mia.scott@live.com,24-11-23,Samsung,1,139,France,Delivered,TikTok
+79,Eliana Gray,eliana.g@mail.com,09-01-24,apple Watch,1,129,USA,Returned,Facebook
+80,Jack Torres,jack.t@gmail.com,09-12-23,MacbooK,1,129,UK,Returned,TikTok
+81,Kai Long,kai.l@gmail.com,14-01-24,samsung,1,129,Germany,Pending,TikTok
+82,Kinsley Cook,kinsley.c@mail.com,07-01-24,Apple Watch,1,129,USA,Delivered,Instagram
+83,Leilani Hall,leilani.h@mail.com,01-01-24,Apple Watch,1,129,USA,Delivered,Instagram
+84,Miles Murphy,miles.m@gmail.com,29-12-23,Apple,1,129,Canada,Delivered,Instagram
+85,Theo Cox,theo.c@gmail.com,10-01-24,Macbook,1,129,UK,Delivered,Instagram
+86,Zoe Bennett,zoe.b@gmail.com,13-12-23,Macbook,1,129,UK,Delivered,Facebook
+87,Xavier Bell,xav.b@gmail.com,16-01-24,apple Watch,2,120,USA,Shipped,Instagram
+88,Arlo Rose,arlo.r@gmail.com,22-01-24,Apple Watch,1,119,USA,Delivered,Instagram
+89,Clara Bell,clara.b@mail.com,02-02-24,Apple Watch,1,99,USA,Delivered,Facebook
+90,Lucas Martinez,lucas.m@gmail.com,25-11-23,Samsungg,1,99,Spain,Delivered,Facebook
+91,Roman King,roman.k@gmail.com,04-01-24,apple,1,99,Canada,Shipped,Instagram
+92,Caleb Ortiz,caleb.o@gmail.com,21-12-23,Apple Watch,4 pcs,99,USA,Delivered,TikTok
+93,Aaron Price,aaron.p@gmail.com,18-12-23,Apple,1,89,Canada,Pending,TikTok
+94,Aaron Price,aaron.p@gmail.com,18-12-23,ApplE,one,89,Canada,Pending,tik_tok
+95,Willow Ross,willow.r@mail.com,11-01-24,ApplE,1,88,Canada,Pending,TikTok
+96,Bodie Ward,bodie.w@gmail.com,05-02-24,MacbooK,1,80,UK,Pending,Facebook
+97,Finn Wood,finn.w@gmail.com,18-01-24,ApplE,1,79,Canada,Pending,Facebook
+98,Otto Gray,otto.g@gmail.com,07-02-24,Apple Watch,1,79,USA,Delivered,TikTok
+99,Aurora Gray,aurora.g@mail.com,26-12-23,apple Watch,2,70,USA,Pending,Instagram
+100,Wren James,wren.j@mail.com,31-01-24,apple watch,1,69,USA,Delivered,Instagram
+101,Leon Wood,leon.w@gmail.com,01-02-24,MacbooK,1,65,UK,Pending,TikTok
+102,Lyra Long,lyra.l@gmail.com,13-02-24,apple watch,1,65,USA,Delivered,TikTok
+103,Sloane Perry,sloane.p@mail.com,25-01-24,MacbooK,1,59,UK,Pending,Instagram
+104,Elsie Hill,elsie.h@mail.com,06-02-24,apple,1,55,Canada,Shipped,Instagram
+105,Elias Perry,elias.p@gmail.com,12-01-24,Apple watch,1,52,USA,Shipped,Facebook
+106,Felix Bell,felix.b@gmail.com,24-01-24,apple Watch,1,49,USA,Returned,Facebook
+107,Kit Rose,kit.r@mail.com,18-02-24,Apple watch,1,49,USA,Shipped,Instagram
+108,Lyra James,lyra.j@mail.com,19-01-24,Apple watch,2,48,USA,Shipped,Instagram
+109,Chloe Moore,chloe.m@gmail.com,08-12-23,apple watch,1,45,USA,Delivered,Instagram
+110,Nova Brown,nova.b@mail.com,03-01-24,apple watch,1,45,USA,Delivered,Facebook
+111,Soren Wood,soren.w@mail.com,14-02-24,samsung,1,45,Germany,Pending,Facebook
+112,Oscar Gray,oscar.g@gmail.com,30-01-24,apple,3,45,Canada,Shipped,Facebook
+113,Violet Scott,violet.s@mail.com,28-12-23,Apple watch,1,40,USA,Shipped,Facebook
+114,Hugo Reed,hugo.r@gmail.com,26-01-24,apple watch,1,39,USA,Delivered,TikTok
+115,Freya Long,freya.l@mail.com,29-01-24,apple Watch,1,38,USA,Pending,TikTok
+116,Esme Bell,esme.b@gmail.com,11-02-24,apple Watch,1,35,USA,Pending,Facebook
+117,Maeve King,maeve.k@gmail.com,17-02-24,ApplE,1,35,Canada,Pending,Facebook
+118,Silas Hill,silas.h@gmail.com,08-01-24,samsung,1,35,Germany,Shipped,TikTok
+119,Opal James,opal.j@gmail.com,15-02-24,macbook,1,32,UK,Shipped,Instagram
+120,Jude King,jude.k@gmail.com,03-02-24,samsung,1,30,Germany,Shipped,Instagram
+121,Atticus Cox,att.c@mail.com,12-02-24,apple,1,29,Canada,Shipped,Instagram
+122,Cassian Gray,cass.g@mail.com,16-02-24,apple watch,1,25,USA,Delivered,TikTok
+123,Remi Ross,remi.r@gmail.com,09-02-24,Apple watch,2,25,USA,Shipped,Instagram
+124,Ada Ward,ada.w@mail,23-01-24,Apple,one,$25 ,CAN,shipped,tiktok
+125,Ada Ward,ada.w@mail,23-01-24,Apple,one,$25 ,CAN,shipped,tiktok
+126,Blythe Ward,bly.w@gmail.com,19-02-24,Macbook,1,22,UK,Delivered,TikTok
+127,Nora Ross,nora.r@mail.com,27-01-24,samsung,1,20,Germany,Shipped,Facebook
+128,Rafe Hill,rafe.h@mail.com,20-02-24,samsung,1,18,Germany,Pending,Facebook
+129,Willa Ortiz,willa.o@gmail.com,21-02-24,Apple watch,1,15,USA,Shipped,Instagram
+130,Gus Bell,gus.b@mail.com,22-02-24,MacbooK,3 pack,12,UK,Delivered,TikTok
+131,Ankit Patel,ankit@@patel.com,07-11-23,samsung,1,0,india,pending,FB
+132,Ankit Patel,ankit@@patel.com,07-11-23,samsung,1,0,india,pending,FB
+133,Ankit Patel,ankit@patel.com,07-11-23,samsung,1,,India,Pending,Facebook
